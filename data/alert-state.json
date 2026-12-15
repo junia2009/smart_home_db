@@ -3,13 +3,13 @@
     "tempHigh": false,
     "tempLow": true,
     "humHigh": false,
-    "humLow": false,
+    "humLow": true,
     "diHigh": false,
     "vhLow": true
   },
   "lastNotified": {},
   "lastReport": "2026-08-02",
   "lineLimitMonth": null,
-  "updatedAt": 1797367518,
+  "updatedAt": 1797368430,
   "season": "winter"
 }
