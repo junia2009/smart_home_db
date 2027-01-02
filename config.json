@@ -1,0 +1,33 @@
+{
+  "roomName": "リビング",
+  "alertTitle": "【リビング環境アラート】",
+  "reportTitle": "【リビング環境レポート】",
+  "notifications": { "enabled": false },
+  "dailyReport": { "enabled": true, "hour": 7 },
+  "renotifyHours": 3,
+  "watchdog": { "enabled": true, "staleMinutes": 120, "renotifyHours": 6 },
+  "retention": { "months": 6 },
+  "power": { "yenPerKwh": 31 },
+  "timezoneOffsetHours": 9,
+  "seasons": {
+    "summerMonths": [5, 6, 7, 8, 9, 10]
+  },
+  "thresholds": {
+    "summer": {
+      "tempHigh": 28,
+      "tempLow": 22,
+      "humHigh": 75,
+      "humLow": null,
+      "diHigh": 80,
+      "vhLow": null
+    },
+    "winter": {
+      "tempHigh": 26,
+      "tempLow": 18,
+      "humHigh": 60,
+      "humLow": 40,
+      "diHigh": null,
+      "vhLow": 7
+    }
+  }
+}

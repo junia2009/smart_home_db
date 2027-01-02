@@ -1,0 +1,15 @@
+{
+  "active": {
+    "tempHigh": false,
+    "tempLow": false,
+    "humHigh": false,
+    "humLow": false,
+    "diHigh": false,
+    "vhLow": false
+  },
+  "lastNotified": {},
+  "lastReport": "2026-08-02",
+  "lineLimitMonth": null,
+  "updatedAt": 1798882244,
+  "season": "winter"
+}
